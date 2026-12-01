@@ -1,166 +1,159 @@
 {
-  "sample_time_cst": "2026-12-01T15:01:57+08:00",
+  "sample_time_cst": "2026-12-01T15:12:07+08:00",
   "date_cst": "2026-12-01",
   "source": "https://api.shmaas.net",
   "route": "浦东78路",
   "strategy": "rotating_every_5th_stop_plus_terminals",
-  "sampling_phase": 2,
+  "sampling_phase": 4,
   "sampling_stride": 5,
   "success": true,
   "requests": [
     {
       "endpoint": "querytrafficline",
-      "elapsed_ms": 1743
+      "elapsed_ms": 1379
     },
     {
       "endpoint": "querybusline",
       "direction": 0,
-      "elapsed_ms": 1304
+      "elapsed_ms": 1021
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
       "stop_id": "start_133733",
       "probe_type": "rotating",
-      "elapsed_ms": 1308
+      "elapsed_ms": 1154
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
-      "stop_id": "133735",
+      "stop_id": "133737",
       "probe_type": "rotating",
-      "elapsed_ms": 1349
+      "elapsed_ms": 1060
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
-      "stop_id": "133895",
+      "stop_id": "133742",
       "probe_type": "rotating",
-      "elapsed_ms": 1608
+      "elapsed_ms": 1060
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
-      "stop_id": "133745",
+      "stop_id": "133747",
       "probe_type": "rotating",
-      "elapsed_ms": 1284
+      "elapsed_ms": 1088
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
-      "stop_id": "133750",
+      "stop_id": "133752",
       "probe_type": "rotating",
-      "elapsed_ms": 1270
+      "elapsed_ms": 1116
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
-      "stop_id": "133755",
+      "stop_id": "133757",
       "probe_type": "rotating",
-      "elapsed_ms": 1409
+      "elapsed_ms": 1071
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
-      "stop_id": "133760",
+      "stop_id": "133762",
       "probe_type": "rotating",
-      "elapsed_ms": 1716
+      "elapsed_ms": 1073
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
-      "stop_id": "133765",
+      "stop_id": "133767",
       "probe_type": "rotating",
-      "elapsed_ms": 1225
-    },
-    {
-      "endpoint": "getbusstoparrivedetails",
-      "direction": 0,
-      "stop_id": "133770",
-      "probe_type": "rotating",
-      "elapsed_ms": 1204
+      "elapsed_ms": 3353
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
       "stop_id": "133772",
       "probe_type": "rotating",
-      "elapsed_ms": 1600
+      "elapsed_ms": 1112
     },
     {
       "endpoint": "querybusline",
       "direction": 1,
-      "elapsed_ms": 1206
+      "elapsed_ms": 1150
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
       "stop_id": "start_133773",
       "probe_type": "rotating",
-      "elapsed_ms": 1345
+      "elapsed_ms": 1055
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
-      "stop_id": "133775",
+      "stop_id": "133777",
       "probe_type": "rotating",
-      "elapsed_ms": 1386
+      "elapsed_ms": 1072
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
-      "stop_id": "133779",
+      "stop_id": "133781",
       "probe_type": "rotating",
-      "elapsed_ms": 1319
+      "elapsed_ms": 1043
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
-      "stop_id": "133784",
+      "stop_id": "133785",
       "probe_type": "rotating",
-      "elapsed_ms": 1374
+      "elapsed_ms": 1287
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
-      "stop_id": "133788",
+      "stop_id": "133790",
       "probe_type": "rotating",
-      "elapsed_ms": 1307
+      "elapsed_ms": 1111
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
-      "stop_id": "133793",
+      "stop_id": "133795",
       "probe_type": "rotating",
-      "elapsed_ms": 1246
+      "elapsed_ms": 1052
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
-      "stop_id": "133798",
+      "stop_id": "133800",
       "probe_type": "rotating",
-      "elapsed_ms": 1379
+      "elapsed_ms": 1091
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
-      "stop_id": "133803",
+      "stop_id": "133805",
       "probe_type": "rotating",
-      "elapsed_ms": 1275
+      "elapsed_ms": 1059
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
-      "stop_id": "133808",
+      "stop_id": "133810",
       "probe_type": "rotating",
-      "elapsed_ms": 1430
+      "elapsed_ms": 1170
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
       "stop_id": "133812",
       "probe_type": "rotating",
-      "elapsed_ms": 1274
+      "elapsed_ms": 982
     }
   ],
   "directions": [
@@ -169,8 +162,8 @@
       "start_stop": "港城路地铁站",
       "end_stop": "锦带路迎春路（浦东新区办公中心）",
       "stop_count": 40,
-      "sampled_stop_count": 10,
-      "sampling_phase": 2,
+      "sampled_stop_count": 9,
+      "sampling_phase": 4,
       "sampled_stops": [
         {
           "seq": 1,
@@ -180,58 +173,51 @@
           "ok": true
         },
         {
-          "seq": 3,
-          "stop_id": "133735",
-          "stop_name": "和龙路花山路",
+          "seq": 5,
+          "stop_id": "133737",
+          "stop_name": "大同路和龙路",
           "probe_type": "rotating",
           "ok": true
         },
         {
-          "seq": 8,
-          "stop_id": "133895",
-          "stop_name": "花山路大同路",
+          "seq": 10,
+          "stop_id": "133742",
+          "stop_name": "杨高北路花山路",
           "probe_type": "rotating",
           "ok": true
         },
         {
-          "seq": 13,
-          "stop_id": "133745",
-          "stop_name": "杨高北路航津路",
+          "seq": 15,
+          "stop_id": "133747",
+          "stop_name": "杨高北路洲海路（外高桥保税区）",
           "probe_type": "rotating",
           "ok": true
         },
         {
-          "seq": 18,
-          "stop_id": "133750",
-          "stop_name": "金高路东靖路",
+          "seq": 20,
+          "stop_id": "133752",
+          "stop_name": "金高路源华路",
           "probe_type": "rotating",
           "ok": true
         },
         {
-          "seq": 23,
-          "stop_id": "133755",
-          "stop_name": "五莲路归昌路",
+          "seq": 25,
+          "stop_id": "133757",
+          "stop_name": "五莲路东陆路",
           "probe_type": "rotating",
           "ok": true
         },
         {
-          "seq": 28,
-          "stop_id": "133760",
-          "stop_name": "张杨北路博兴路",
+          "seq": 30,
+          "stop_id": "133762",
+          "stop_name": "金杨路枣庄路",
           "probe_type": "rotating",
           "ok": true
         },
         {
-          "seq": 33,
-          "stop_id": "133765",
-          "stop_name": "云山路灵山路",
-          "probe_type": "rotating",
-          "ok": true
-        },
-        {
-          "seq": 38,
-          "stop_id": "133770",
-          "stop_name": "丁香路民生路",
+          "seq": 35,
+          "stop_id": "133767",
+          "stop_name": "芳甸路杨高中路",
           "probe_type": "rotating",
           "ok": true
         },
@@ -250,7 +236,7 @@
       "end_stop": "港城路地铁站",
       "stop_count": 42,
       "sampled_stop_count": 10,
-      "sampling_phase": 2,
+      "sampling_phase": 4,
       "sampled_stops": [
         {
           "seq": 1,
@@ -260,58 +246,58 @@
           "ok": true
         },
         {
-          "seq": 3,
-          "stop_id": "133775",
-          "stop_name": "丁香路民生路",
+          "seq": 5,
+          "stop_id": "133777",
+          "stop_name": "丁香路金松路",
           "probe_type": "rotating",
           "ok": true
         },
         {
-          "seq": 8,
-          "stop_id": "133779",
-          "stop_name": "云山路银山路",
+          "seq": 10,
+          "stop_id": "133781",
+          "stop_name": "金杨路云山路",
           "probe_type": "rotating",
           "ok": true
         },
         {
-          "seq": 13,
-          "stop_id": "133784",
-          "stop_name": "金杨路金桥路",
+          "seq": 15,
+          "stop_id": "133785",
+          "stop_name": "张杨北路博兴路",
           "probe_type": "rotating",
           "ok": true
         },
         {
-          "seq": 18,
-          "stop_id": "133788",
-          "stop_name": "五莲路东陆路",
+          "seq": 20,
+          "stop_id": "133790",
+          "stop_name": "五莲路归昌路",
           "probe_type": "rotating",
           "ok": true
         },
         {
-          "seq": 23,
-          "stop_id": "133793",
-          "stop_name": "金高路源华路",
+          "seq": 25,
+          "stop_id": "133795",
+          "stop_name": "金高路东靖路",
           "probe_type": "rotating",
           "ok": true
         },
         {
-          "seq": 28,
-          "stop_id": "133798",
-          "stop_name": "杨高北路洲海路（外高桥保税区）",
+          "seq": 30,
+          "stop_id": "133800",
+          "stop_name": "杨高北路航津路",
           "probe_type": "rotating",
           "ok": true
         },
         {
-          "seq": 33,
-          "stop_id": "133803",
-          "stop_name": "杨高北路花山路",
+          "seq": 35,
+          "stop_id": "133805",
+          "stop_name": "大同路花山路",
           "probe_type": "rotating",
           "ok": true
         },
         {
-          "seq": 38,
-          "stop_id": "133808",
-          "stop_name": "大同路和龙路",
+          "seq": 40,
+          "stop_id": "133810",
+          "stop_name": "和龙路花山路",
           "probe_type": "rotating",
           "ok": true
         },
@@ -341,12 +327,12 @@
         {
           "direction": 0,
           "role": "current",
-          "stop_seq": 28,
-          "stop_id": "133760",
-          "stop_name": "张杨北路博兴路",
-          "arrive_time": "13",
-          "distance": "2730",
-          "remaining_stops": 6,
+          "stop_seq": 30,
+          "stop_id": "133762",
+          "stop_name": "金杨路枣庄路",
+          "arrive_time": "8",
+          "distance": "2569",
+          "remaining_stops": 4,
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -369,36 +355,36 @@
         {
           "direction": 1,
           "role": "current",
-          "stop_seq": 28,
-          "stop_id": "133798",
-          "stop_name": "杨高北路洲海路（外高桥保税区）",
-          "arrive_time": "11",
-          "distance": "3675",
-          "remaining_stops": 5,
+          "stop_seq": 30,
+          "stop_id": "133800",
+          "stop_name": "杨高北路航津路",
+          "arrive_time": "6",
+          "distance": "3366",
+          "remaining_stops": 3,
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "current",
-          "stop_seq": 33,
-          "stop_id": "133803",
-          "stop_name": "杨高北路花山路",
-          "arrive_time": "21",
-          "distance": "7436",
-          "remaining_stops": 10,
+          "stop_seq": 35,
+          "stop_id": "133805",
+          "stop_name": "大同路花山路",
+          "arrive_time": "18",
+          "distance": "6830",
+          "remaining_stops": 8,
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "next",
-          "stop_seq": 38,
-          "stop_id": "133808",
-          "stop_name": "大同路和龙路",
-          "arrive_time": "31",
-          "distance": "9795",
-          "remaining_stops": "15",
+          "stop_seq": 40,
+          "stop_id": "133810",
+          "stop_name": "和龙路花山路",
+          "arrive_time": "27",
+          "distance": "9268",
+          "remaining_stops": "13",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -408,9 +394,9 @@
           "stop_seq": 42,
           "stop_id": "133812",
           "stop_name": "港城路地铁站",
-          "arrive_time": "43",
-          "distance": "11866",
-          "remaining_stops": "19",
+          "arrive_time": "30",
+          "distance": "10207",
+          "remaining_stops": "15",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -436,95 +422,84 @@
           "stop_id": "start_133733",
           "stop_name": "港城路地铁站",
           "dispatch_time": "15:40",
-          "dispatch_countdown": "剩余38分钟",
+          "dispatch_countdown": "剩余28分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
           "role": "dispatch",
-          "stop_seq": 3,
-          "stop_id": "133735",
-          "stop_name": "和龙路花山路",
+          "stop_seq": 5,
+          "stop_id": "133737",
+          "stop_name": "大同路和龙路",
           "dispatch_time": "15:40",
-          "dispatch_countdown": "剩余38分钟",
+          "dispatch_countdown": "剩余28分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
           "role": "dispatch",
-          "stop_seq": 8,
-          "stop_id": "133895",
-          "stop_name": "花山路大同路",
+          "stop_seq": 10,
+          "stop_id": "133742",
+          "stop_name": "杨高北路花山路",
           "dispatch_time": "15:40",
-          "dispatch_countdown": "剩余38分钟",
+          "dispatch_countdown": "剩余28分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
           "role": "dispatch",
-          "stop_seq": 13,
-          "stop_id": "133745",
-          "stop_name": "杨高北路航津路",
+          "stop_seq": 15,
+          "stop_id": "133747",
+          "stop_name": "杨高北路洲海路（外高桥保税区）",
           "dispatch_time": "15:40",
-          "dispatch_countdown": "剩余38分钟",
+          "dispatch_countdown": "剩余28分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
           "role": "dispatch",
-          "stop_seq": 18,
-          "stop_id": "133750",
-          "stop_name": "金高路东靖路",
+          "stop_seq": 20,
+          "stop_id": "133752",
+          "stop_name": "金高路源华路",
           "dispatch_time": "15:40",
-          "dispatch_countdown": "剩余38分钟",
+          "dispatch_countdown": "剩余28分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
           "role": "dispatch",
-          "stop_seq": 23,
-          "stop_id": "133755",
-          "stop_name": "五莲路归昌路",
+          "stop_seq": 25,
+          "stop_id": "133757",
+          "stop_name": "五莲路东陆路",
           "dispatch_time": "15:40",
-          "dispatch_countdown": "剩余38分钟",
+          "dispatch_countdown": "剩余28分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
           "role": "dispatch",
-          "stop_seq": 28,
-          "stop_id": "133760",
-          "stop_name": "张杨北路博兴路",
+          "stop_seq": 30,
+          "stop_id": "133762",
+          "stop_name": "金杨路枣庄路",
           "dispatch_time": "15:40",
-          "dispatch_countdown": "剩余38分钟",
+          "dispatch_countdown": "剩余28分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
           "role": "dispatch",
-          "stop_seq": 33,
-          "stop_id": "133765",
-          "stop_name": "云山路灵山路",
+          "stop_seq": 35,
+          "stop_id": "133767",
+          "stop_name": "芳甸路杨高中路",
           "dispatch_time": "15:40",
-          "dispatch_countdown": "剩余38分钟",
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 0,
-          "role": "dispatch",
-          "stop_seq": 38,
-          "stop_id": "133770",
-          "stop_name": "丁香路民生路",
-          "dispatch_time": "15:40",
-          "dispatch_countdown": "剩余38分钟",
+          "dispatch_countdown": "剩余28分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -535,7 +510,7 @@
           "stop_id": "133772",
           "stop_name": "锦带路迎春路（浦东新区办公中心）",
           "dispatch_time": "15:40",
-          "dispatch_countdown": "剩余38分钟",
+          "dispatch_countdown": "剩余28分钟",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -550,21 +525,122 @@
         "沪A35186D"
       ],
       "directions": [
+        0,
         1
       ],
       "roles": [
-        "current"
+        "current",
+        "dispatch"
       ],
       "observations": [
         {
+          "direction": 0,
+          "role": "dispatch",
+          "stop_seq": 1,
+          "stop_id": "start_133733",
+          "stop_name": "港城路地铁站",
+          "dispatch_time": "15:55",
+          "dispatch_countdown": "剩余43分钟",
+          "service_hints": [],
+          "probe_type": "rotating"
+        },
+        {
+          "direction": 0,
+          "role": "dispatch",
+          "stop_seq": 5,
+          "stop_id": "133737",
+          "stop_name": "大同路和龙路",
+          "dispatch_time": "15:55",
+          "dispatch_countdown": "剩余43分钟",
+          "service_hints": [],
+          "probe_type": "rotating"
+        },
+        {
+          "direction": 0,
+          "role": "dispatch",
+          "stop_seq": 10,
+          "stop_id": "133742",
+          "stop_name": "杨高北路花山路",
+          "dispatch_time": "15:55",
+          "dispatch_countdown": "剩余43分钟",
+          "service_hints": [],
+          "probe_type": "rotating"
+        },
+        {
+          "direction": 0,
+          "role": "dispatch",
+          "stop_seq": 15,
+          "stop_id": "133747",
+          "stop_name": "杨高北路洲海路（外高桥保税区）",
+          "dispatch_time": "15:55",
+          "dispatch_countdown": "剩余43分钟",
+          "service_hints": [],
+          "probe_type": "rotating"
+        },
+        {
+          "direction": 0,
+          "role": "dispatch",
+          "stop_seq": 20,
+          "stop_id": "133752",
+          "stop_name": "金高路源华路",
+          "dispatch_time": "15:55",
+          "dispatch_countdown": "剩余43分钟",
+          "service_hints": [],
+          "probe_type": "rotating"
+        },
+        {
+          "direction": 0,
+          "role": "dispatch",
+          "stop_seq": 25,
+          "stop_id": "133757",
+          "stop_name": "五莲路东陆路",
+          "dispatch_time": "15:55",
+          "dispatch_countdown": "剩余43分钟",
+          "service_hints": [],
+          "probe_type": "rotating"
+        },
+        {
+          "direction": 0,
+          "role": "dispatch",
+          "stop_seq": 30,
+          "stop_id": "133762",
+          "stop_name": "金杨路枣庄路",
+          "dispatch_time": "15:55",
+          "dispatch_countdown": "剩余43分钟",
+          "service_hints": [],
+          "probe_type": "rotating"
+        },
+        {
+          "direction": 0,
+          "role": "dispatch",
+          "stop_seq": 35,
+          "stop_id": "133767",
+          "stop_name": "芳甸路杨高中路",
+          "dispatch_time": "15:55",
+          "dispatch_countdown": "剩余43分钟",
+          "service_hints": [],
+          "probe_type": "rotating"
+        },
+        {
+          "direction": 0,
+          "role": "dispatch",
+          "stop_seq": 40,
+          "stop_id": "133772",
+          "stop_name": "锦带路迎春路（浦东新区办公中心）",
+          "dispatch_time": "15:55",
+          "dispatch_countdown": "剩余43分钟",
+          "service_hints": [],
+          "probe_type": "rotating"
+        },
+        {
           "direction": 1,
           "role": "current",
-          "stop_seq": 38,
-          "stop_id": "133808",
-          "stop_name": "大同路和龙路",
-          "arrive_time": "9",
-          "distance": "2076",
-          "remaining_stops": 5,
+          "stop_seq": 40,
+          "stop_id": "133810",
+          "stop_name": "和龙路花山路",
+          "arrive_time": "1",
+          "distance": "100",
+          "remaining_stops": 1,
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -574,9 +650,51 @@
           "stop_seq": 42,
           "stop_id": "133812",
           "stop_name": "港城路地铁站",
-          "arrive_time": "15",
-          "distance": "4147",
-          "remaining_stops": 9,
+          "arrive_time": "4",
+          "distance": "1040",
+          "remaining_stops": 3,
+          "service_hints": [],
+          "probe_type": "rotating"
+        }
+      ],
+      "dispatch_times": [
+        "15:55"
+      ]
+    },
+    {
+      "plate": "沪A35591D",
+      "raw_values": [
+        "沪A35591D"
+      ],
+      "directions": [
+        0
+      ],
+      "roles": [
+        "current",
+        "next"
+      ],
+      "observations": [
+        {
+          "direction": 0,
+          "role": "current",
+          "stop_seq": 25,
+          "stop_id": "133757",
+          "stop_name": "五莲路东陆路",
+          "arrive_time": "1",
+          "distance": "93",
+          "remaining_stops": 1,
+          "service_hints": [],
+          "probe_type": "rotating"
+        },
+        {
+          "direction": 0,
+          "role": "next",
+          "stop_seq": 30,
+          "stop_id": "133762",
+          "stop_name": "金杨路枣庄路",
+          "arrive_time": "13",
+          "distance": "3412",
+          "remaining_stops": "6",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -599,60 +717,36 @@
         {
           "direction": 1,
           "role": "current",
-          "stop_seq": 13,
-          "stop_id": "133784",
-          "stop_name": "金杨路金桥路",
-          "arrive_time": "2",
-          "distance": "440",
-          "remaining_stops": 2,
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 1,
-          "role": "current",
-          "stop_seq": 18,
-          "stop_id": "133788",
-          "stop_name": "五莲路东陆路",
-          "arrive_time": "14",
-          "distance": "3377",
-          "remaining_stops": 7,
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 1,
-          "role": "current",
-          "stop_seq": 23,
-          "stop_id": "133793",
-          "stop_name": "金高路源华路",
-          "arrive_time": "26",
-          "distance": "5732",
-          "remaining_stops": 12,
+          "stop_seq": 25,
+          "stop_id": "133795",
+          "stop_name": "金高路东靖路",
+          "arrive_time": "18",
+          "distance": "4025",
+          "remaining_stops": 8,
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "next",
-          "stop_seq": 28,
-          "stop_id": "133798",
-          "stop_name": "杨高北路洲海路（外高桥保税区）",
-          "arrive_time": "38",
-          "distance": "9863",
-          "remaining_stops": "17",
+          "stop_seq": 30,
+          "stop_id": "133800",
+          "stop_name": "杨高北路航津路",
+          "arrive_time": "29",
+          "distance": "8359",
+          "remaining_stops": "13",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "next",
-          "stop_seq": 33,
-          "stop_id": "133803",
-          "stop_name": "杨高北路花山路",
-          "arrive_time": "48",
-          "distance": "13624",
-          "remaining_stops": "22",
+          "stop_seq": 35,
+          "stop_id": "133805",
+          "stop_name": "大同路花山路",
+          "arrive_time": "40",
+          "distance": "11824",
+          "remaining_stops": "18",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -675,36 +769,24 @@
         {
           "direction": 0,
           "role": "current",
-          "stop_seq": 3,
-          "stop_id": "133735",
-          "stop_name": "和龙路花山路",
-          "arrive_time": "2",
-          "distance": "524",
-          "remaining_stops": 2,
+          "stop_seq": 10,
+          "stop_id": "133742",
+          "stop_name": "杨高北路花山路",
+          "arrive_time": "5",
+          "distance": "1136",
+          "remaining_stops": 3,
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
           "role": "next",
-          "stop_seq": 8,
-          "stop_id": "133895",
-          "stop_name": "花山路大同路",
-          "arrive_time": "11",
-          "distance": "3266",
-          "remaining_stops": "7",
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 0,
-          "role": "next",
-          "stop_seq": 13,
-          "stop_id": "133745",
-          "stop_name": "杨高北路航津路",
-          "arrive_time": "19",
-          "distance": "6463",
-          "remaining_stops": "12",
+          "stop_seq": 15,
+          "stop_id": "133747",
+          "stop_name": "杨高北路洲海路（外高桥保税区）",
+          "arrive_time": "14",
+          "distance": "5266",
+          "remaining_stops": "8",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -730,95 +812,84 @@
           "stop_id": "start_133733",
           "stop_name": "港城路地铁站",
           "dispatch_time": "15:25",
-          "dispatch_countdown": "剩余23分钟",
+          "dispatch_countdown": "剩余13分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
           "role": "dispatch",
-          "stop_seq": 3,
-          "stop_id": "133735",
-          "stop_name": "和龙路花山路",
+          "stop_seq": 5,
+          "stop_id": "133737",
+          "stop_name": "大同路和龙路",
           "dispatch_time": "15:25",
-          "dispatch_countdown": "剩余23分钟",
+          "dispatch_countdown": "剩余13分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
           "role": "dispatch",
-          "stop_seq": 8,
-          "stop_id": "133895",
-          "stop_name": "花山路大同路",
+          "stop_seq": 10,
+          "stop_id": "133742",
+          "stop_name": "杨高北路花山路",
           "dispatch_time": "15:25",
-          "dispatch_countdown": "剩余23分钟",
+          "dispatch_countdown": "剩余13分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
           "role": "dispatch",
-          "stop_seq": 13,
-          "stop_id": "133745",
-          "stop_name": "杨高北路航津路",
+          "stop_seq": 15,
+          "stop_id": "133747",
+          "stop_name": "杨高北路洲海路（外高桥保税区）",
           "dispatch_time": "15:25",
-          "dispatch_countdown": "剩余23分钟",
+          "dispatch_countdown": "剩余13分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
           "role": "dispatch",
-          "stop_seq": 18,
-          "stop_id": "133750",
-          "stop_name": "金高路东靖路",
+          "stop_seq": 20,
+          "stop_id": "133752",
+          "stop_name": "金高路源华路",
           "dispatch_time": "15:25",
-          "dispatch_countdown": "剩余23分钟",
+          "dispatch_countdown": "剩余13分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
           "role": "dispatch",
-          "stop_seq": 23,
-          "stop_id": "133755",
-          "stop_name": "五莲路归昌路",
+          "stop_seq": 25,
+          "stop_id": "133757",
+          "stop_name": "五莲路东陆路",
           "dispatch_time": "15:25",
-          "dispatch_countdown": "剩余23分钟",
+          "dispatch_countdown": "剩余13分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
           "role": "dispatch",
-          "stop_seq": 28,
-          "stop_id": "133760",
-          "stop_name": "张杨北路博兴路",
+          "stop_seq": 30,
+          "stop_id": "133762",
+          "stop_name": "金杨路枣庄路",
           "dispatch_time": "15:25",
-          "dispatch_countdown": "剩余23分钟",
+          "dispatch_countdown": "剩余13分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
           "role": "dispatch",
-          "stop_seq": 33,
-          "stop_id": "133765",
-          "stop_name": "云山路灵山路",
+          "stop_seq": 35,
+          "stop_id": "133767",
+          "stop_name": "芳甸路杨高中路",
           "dispatch_time": "15:25",
-          "dispatch_countdown": "剩余23分钟",
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 0,
-          "role": "dispatch",
-          "stop_seq": 38,
-          "stop_id": "133770",
-          "stop_name": "丁香路民生路",
-          "dispatch_time": "15:25",
-          "dispatch_countdown": "剩余23分钟",
+          "dispatch_countdown": "剩余13分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -829,7 +900,7 @@
           "stop_id": "133772",
           "stop_name": "锦带路迎春路（浦东新区办公中心）",
           "dispatch_time": "15:25",
-          "dispatch_countdown": "剩余23分钟",
+          "dispatch_countdown": "剩余13分钟",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -853,12 +924,12 @@
         {
           "direction": 0,
           "role": "next",
-          "stop_seq": 33,
-          "stop_id": "133765",
-          "stop_name": "云山路灵山路",
-          "arrive_time": "10",
-          "distance": "2626",
-          "remaining_stops": "5",
+          "stop_seq": 35,
+          "stop_id": "133767",
+          "stop_name": "芳甸路杨高中路",
+          "arrive_time": "8",
+          "distance": "3115",
+          "remaining_stops": "2",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -868,9 +939,9 @@
           "stop_seq": 40,
           "stop_id": "133772",
           "stop_name": "锦带路迎春路（浦东新区办公中心）",
-          "arrive_time": "27",
-          "distance": "7738",
-          "remaining_stops": "12",
+          "arrive_time": "17",
+          "distance": "5112",
+          "remaining_stops": "7",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -886,123 +957,36 @@
         0
       ],
       "roles": [
-        "dispatch"
+        "current",
+        "next"
       ],
       "observations": [
         {
           "direction": 0,
-          "role": "dispatch",
-          "stop_seq": 1,
-          "stop_id": "start_133733",
-          "stop_name": "港城路地铁站",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
+          "role": "current",
+          "stop_seq": 5,
+          "stop_id": "133737",
+          "stop_name": "大同路和龙路",
+          "arrive_time": "6",
+          "distance": "1655",
+          "remaining_stops": 4,
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
-          "role": "dispatch",
-          "stop_seq": 3,
-          "stop_id": "133735",
-          "stop_name": "和龙路花山路",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 0,
-          "role": "dispatch",
-          "stop_seq": 8,
-          "stop_id": "133895",
-          "stop_name": "花山路大同路",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 0,
-          "role": "dispatch",
-          "stop_seq": 13,
-          "stop_id": "133745",
-          "stop_name": "杨高北路航津路",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 0,
-          "role": "dispatch",
-          "stop_seq": 18,
-          "stop_id": "133750",
-          "stop_name": "金高路东靖路",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 0,
-          "role": "dispatch",
-          "stop_seq": 23,
-          "stop_id": "133755",
-          "stop_name": "五莲路归昌路",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 0,
-          "role": "dispatch",
-          "stop_seq": 28,
-          "stop_id": "133760",
-          "stop_name": "张杨北路博兴路",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 0,
-          "role": "dispatch",
-          "stop_seq": 33,
-          "stop_id": "133765",
-          "stop_name": "云山路灵山路",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 0,
-          "role": "dispatch",
-          "stop_seq": 38,
-          "stop_id": "133770",
-          "stop_name": "丁香路民生路",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 0,
-          "role": "dispatch",
-          "stop_seq": 40,
-          "stop_id": "133772",
-          "stop_name": "锦带路迎春路（浦东新区办公中心）",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
+          "role": "next",
+          "stop_seq": 10,
+          "stop_id": "133742",
+          "stop_name": "杨高北路花山路",
+          "arrive_time": "15",
+          "distance": "4000",
+          "remaining_stops": "9",
           "service_hints": [],
           "probe_type": "rotating"
         }
       ],
-      "dispatch_times": [
-        "15:10"
-      ]
+      "dispatch_times": []
     },
     {
       "plate": "沪A53062D",
@@ -1020,48 +1004,36 @@
         {
           "direction": 1,
           "role": "current",
-          "stop_seq": 3,
-          "stop_id": "133775",
-          "stop_name": "丁香路民生路",
-          "arrive_time": "0",
-          "distance": "0",
-          "remaining_stops": 0,
+          "stop_seq": 10,
+          "stop_id": "133781",
+          "stop_name": "金杨路云山路",
+          "arrive_time": "5",
+          "distance": "1325",
+          "remaining_stops": 3,
+          "service_hints": [],
+          "probe_type": "rotating"
+        },
+        {
+          "direction": 1,
+          "role": "current",
+          "stop_seq": 15,
+          "stop_id": "133785",
+          "stop_name": "张杨北路博兴路",
+          "arrive_time": "14",
+          "distance": "3737",
+          "remaining_stops": 8,
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "next",
-          "stop_seq": 13,
-          "stop_id": "133784",
-          "stop_name": "金杨路金桥路",
-          "arrive_time": "20",
-          "distance": "5622",
-          "remaining_stops": "10",
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 1,
-          "role": "next",
-          "stop_seq": 18,
-          "stop_id": "133788",
-          "stop_name": "五莲路东陆路",
-          "arrive_time": "31",
-          "distance": "8559",
-          "remaining_stops": "15",
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 1,
-          "role": "next",
-          "stop_seq": 23,
-          "stop_id": "133793",
-          "stop_name": "金高路源华路",
-          "arrive_time": "44",
-          "distance": "10976",
-          "remaining_stops": "20",
+          "stop_seq": 25,
+          "stop_id": "133795",
+          "stop_name": "金高路东靖路",
+          "arrive_time": "37",
+          "distance": "8771",
+          "remaining_stops": "18",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -1087,95 +1059,95 @@
           "stop_id": "start_133773",
           "stop_name": "锦带路迎春路（浦东新区办公中心）",
           "dispatch_time": "15:20",
-          "dispatch_countdown": "剩余18分钟",
+          "dispatch_countdown": "剩余8分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 3,
-          "stop_id": "133775",
-          "stop_name": "丁香路民生路",
+          "stop_seq": 5,
+          "stop_id": "133777",
+          "stop_name": "丁香路金松路",
           "dispatch_time": "15:20",
-          "dispatch_countdown": "剩余18分钟",
+          "dispatch_countdown": "剩余8分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 8,
-          "stop_id": "133779",
-          "stop_name": "云山路银山路",
+          "stop_seq": 10,
+          "stop_id": "133781",
+          "stop_name": "金杨路云山路",
           "dispatch_time": "15:20",
-          "dispatch_countdown": "剩余18分钟",
+          "dispatch_countdown": "剩余8分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 13,
-          "stop_id": "133784",
-          "stop_name": "金杨路金桥路",
+          "stop_seq": 15,
+          "stop_id": "133785",
+          "stop_name": "张杨北路博兴路",
           "dispatch_time": "15:20",
-          "dispatch_countdown": "剩余18分钟",
+          "dispatch_countdown": "剩余8分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 18,
-          "stop_id": "133788",
-          "stop_name": "五莲路东陆路",
+          "stop_seq": 20,
+          "stop_id": "133790",
+          "stop_name": "五莲路归昌路",
           "dispatch_time": "15:20",
-          "dispatch_countdown": "剩余18分钟",
+          "dispatch_countdown": "剩余8分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 23,
-          "stop_id": "133793",
-          "stop_name": "金高路源华路",
+          "stop_seq": 25,
+          "stop_id": "133795",
+          "stop_name": "金高路东靖路",
           "dispatch_time": "15:20",
-          "dispatch_countdown": "剩余18分钟",
+          "dispatch_countdown": "剩余8分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 28,
-          "stop_id": "133798",
-          "stop_name": "杨高北路洲海路（外高桥保税区）",
+          "stop_seq": 30,
+          "stop_id": "133800",
+          "stop_name": "杨高北路航津路",
           "dispatch_time": "15:20",
-          "dispatch_countdown": "剩余18分钟",
+          "dispatch_countdown": "剩余8分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 33,
-          "stop_id": "133803",
-          "stop_name": "杨高北路花山路",
+          "stop_seq": 35,
+          "stop_id": "133805",
+          "stop_name": "大同路花山路",
           "dispatch_time": "15:20",
-          "dispatch_countdown": "剩余18分钟",
+          "dispatch_countdown": "剩余8分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 38,
-          "stop_id": "133808",
-          "stop_name": "大同路和龙路",
+          "stop_seq": 40,
+          "stop_id": "133810",
+          "stop_name": "和龙路花山路",
           "dispatch_time": "15:20",
-          "dispatch_countdown": "剩余18分钟",
+          "dispatch_countdown": "剩余8分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1186,7 +1158,7 @@
           "stop_id": "133812",
           "stop_name": "港城路地铁站",
           "dispatch_time": "15:20",
-          "dispatch_countdown": "剩余18分钟",
+          "dispatch_countdown": "剩余8分钟",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -1204,18 +1176,31 @@
         0
       ],
       "roles": [
+        "current",
         "next"
       ],
       "observations": [
         {
           "direction": 0,
+          "role": "current",
+          "stop_seq": 20,
+          "stop_id": "133752",
+          "stop_name": "金高路源华路",
+          "arrive_time": "3",
+          "distance": "1172",
+          "remaining_stops": 2,
+          "service_hints": [],
+          "probe_type": "rotating"
+        },
+        {
+          "direction": 0,
           "role": "next",
-          "stop_seq": 28,
-          "stop_id": "133760",
-          "stop_name": "张杨北路博兴路",
-          "arrive_time": "31",
-          "distance": "8930",
-          "remaining_stops": "15",
+          "stop_seq": 25,
+          "stop_id": "133757",
+          "stop_name": "五莲路东陆路",
+          "arrive_time": "15",
+          "distance": "3413",
+          "remaining_stops": "7",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -1239,12 +1224,12 @@
         {
           "direction": 0,
           "role": "current",
-          "stop_seq": 33,
-          "stop_id": "133765",
-          "stop_name": "云山路灵山路",
-          "arrive_time": "6",
-          "distance": "1159",
-          "remaining_stops": 4,
+          "stop_seq": 35,
+          "stop_id": "133767",
+          "stop_name": "芳甸路杨高中路",
+          "arrive_time": "3",
+          "distance": "1053",
+          "remaining_stops": 1,
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1254,9 +1239,9 @@
           "stop_seq": 40,
           "stop_id": "133772",
           "stop_name": "锦带路迎春路（浦东新区办公中心）",
-          "arrive_time": "23",
-          "distance": "6270",
-          "remaining_stops": 11,
+          "arrive_time": "11",
+          "distance": "3050",
+          "remaining_stops": 6,
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1267,95 +1252,95 @@
           "stop_id": "start_133773",
           "stop_name": "锦带路迎春路（浦东新区办公中心）",
           "dispatch_time": "15:30",
-          "dispatch_countdown": "剩余28分钟",
+          "dispatch_countdown": "剩余18分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 3,
-          "stop_id": "133775",
-          "stop_name": "丁香路民生路",
+          "stop_seq": 5,
+          "stop_id": "133777",
+          "stop_name": "丁香路金松路",
           "dispatch_time": "15:30",
-          "dispatch_countdown": "剩余28分钟",
+          "dispatch_countdown": "剩余18分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 8,
-          "stop_id": "133779",
-          "stop_name": "云山路银山路",
+          "stop_seq": 10,
+          "stop_id": "133781",
+          "stop_name": "金杨路云山路",
           "dispatch_time": "15:30",
-          "dispatch_countdown": "剩余28分钟",
+          "dispatch_countdown": "剩余18分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 13,
-          "stop_id": "133784",
-          "stop_name": "金杨路金桥路",
+          "stop_seq": 15,
+          "stop_id": "133785",
+          "stop_name": "张杨北路博兴路",
           "dispatch_time": "15:30",
-          "dispatch_countdown": "剩余28分钟",
+          "dispatch_countdown": "剩余18分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 18,
-          "stop_id": "133788",
-          "stop_name": "五莲路东陆路",
+          "stop_seq": 20,
+          "stop_id": "133790",
+          "stop_name": "五莲路归昌路",
           "dispatch_time": "15:30",
-          "dispatch_countdown": "剩余28分钟",
+          "dispatch_countdown": "剩余18分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 23,
-          "stop_id": "133793",
-          "stop_name": "金高路源华路",
+          "stop_seq": 25,
+          "stop_id": "133795",
+          "stop_name": "金高路东靖路",
           "dispatch_time": "15:30",
-          "dispatch_countdown": "剩余28分钟",
+          "dispatch_countdown": "剩余18分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 28,
-          "stop_id": "133798",
-          "stop_name": "杨高北路洲海路（外高桥保税区）",
+          "stop_seq": 30,
+          "stop_id": "133800",
+          "stop_name": "杨高北路航津路",
           "dispatch_time": "15:30",
-          "dispatch_countdown": "剩余28分钟",
+          "dispatch_countdown": "剩余18分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 33,
-          "stop_id": "133803",
-          "stop_name": "杨高北路花山路",
+          "stop_seq": 35,
+          "stop_id": "133805",
+          "stop_name": "大同路花山路",
           "dispatch_time": "15:30",
-          "dispatch_countdown": "剩余28分钟",
+          "dispatch_countdown": "剩余18分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 38,
-          "stop_id": "133808",
-          "stop_name": "大同路和龙路",
+          "stop_seq": 40,
+          "stop_id": "133810",
+          "stop_name": "和龙路花山路",
           "dispatch_time": "15:30",
-          "dispatch_countdown": "剩余28分钟",
+          "dispatch_countdown": "剩余18分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1366,7 +1351,7 @@
           "stop_id": "133812",
           "stop_name": "港城路地铁站",
           "dispatch_time": "15:30",
-          "dispatch_countdown": "剩余28分钟",
+          "dispatch_countdown": "剩余18分钟",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -1384,30 +1369,31 @@
         0
       ],
       "roles": [
-        "current"
+        "current",
+        "next"
       ],
       "observations": [
         {
           "direction": 0,
           "role": "current",
-          "stop_seq": 8,
-          "stop_id": "133895",
-          "stop_name": "花山路大同路",
-          "arrive_time": "3",
-          "distance": "733",
-          "remaining_stops": 2,
+          "stop_seq": 15,
+          "stop_id": "133747",
+          "stop_name": "杨高北路洲海路（外高桥保税区）",
+          "arrive_time": "5",
+          "distance": "2056",
+          "remaining_stops": 3,
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
-          "role": "current",
-          "stop_seq": 13,
-          "stop_id": "133745",
-          "stop_name": "杨高北路航津路",
-          "arrive_time": "12",
-          "distance": "3931",
-          "remaining_stops": 7,
+          "role": "next",
+          "stop_seq": 20,
+          "stop_id": "133752",
+          "stop_name": "金高路源华路",
+          "arrive_time": "14",
+          "distance": "6009",
+          "remaining_stops": "8",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -1415,9 +1401,9 @@
       "dispatch_times": []
     },
     {
-      "plate": "沪A61166D",
+      "plate": "沪A59117D",
       "raw_values": [
-        "沪A61166D"
+        "沪A59117D"
       ],
       "directions": [
         1
@@ -1432,96 +1418,96 @@
           "stop_seq": 1,
           "stop_id": "start_133773",
           "stop_name": "锦带路迎春路（浦东新区办公中心）",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
+          "dispatch_time": "15:45",
+          "dispatch_countdown": "剩余33分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 3,
-          "stop_id": "133775",
-          "stop_name": "丁香路民生路",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
+          "stop_seq": 5,
+          "stop_id": "133777",
+          "stop_name": "丁香路金松路",
+          "dispatch_time": "15:45",
+          "dispatch_countdown": "剩余33分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 8,
-          "stop_id": "133779",
-          "stop_name": "云山路银山路",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
+          "stop_seq": 10,
+          "stop_id": "133781",
+          "stop_name": "金杨路云山路",
+          "dispatch_time": "15:45",
+          "dispatch_countdown": "剩余33分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 13,
-          "stop_id": "133784",
-          "stop_name": "金杨路金桥路",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
+          "stop_seq": 15,
+          "stop_id": "133785",
+          "stop_name": "张杨北路博兴路",
+          "dispatch_time": "15:45",
+          "dispatch_countdown": "剩余33分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 18,
-          "stop_id": "133788",
-          "stop_name": "五莲路东陆路",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
+          "stop_seq": 20,
+          "stop_id": "133790",
+          "stop_name": "五莲路归昌路",
+          "dispatch_time": "15:45",
+          "dispatch_countdown": "剩余33分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 23,
-          "stop_id": "133793",
-          "stop_name": "金高路源华路",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
+          "stop_seq": 25,
+          "stop_id": "133795",
+          "stop_name": "金高路东靖路",
+          "dispatch_time": "15:45",
+          "dispatch_countdown": "剩余33分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 28,
-          "stop_id": "133798",
-          "stop_name": "杨高北路洲海路（外高桥保税区）",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
+          "stop_seq": 30,
+          "stop_id": "133800",
+          "stop_name": "杨高北路航津路",
+          "dispatch_time": "15:45",
+          "dispatch_countdown": "剩余33分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 33,
-          "stop_id": "133803",
-          "stop_name": "杨高北路花山路",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
+          "stop_seq": 35,
+          "stop_id": "133805",
+          "stop_name": "大同路花山路",
+          "dispatch_time": "15:45",
+          "dispatch_countdown": "剩余33分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "dispatch",
-          "stop_seq": 38,
-          "stop_id": "133808",
-          "stop_name": "大同路和龙路",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
+          "stop_seq": 40,
+          "stop_id": "133810",
+          "stop_name": "和龙路花山路",
+          "dispatch_time": "15:45",
+          "dispatch_countdown": "剩余33分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1531,15 +1517,54 @@
           "stop_seq": 42,
           "stop_id": "133812",
           "stop_name": "港城路地铁站",
-          "dispatch_time": "15:10",
-          "dispatch_countdown": "剩余8分钟",
+          "dispatch_time": "15:45",
+          "dispatch_countdown": "剩余33分钟",
           "service_hints": [],
           "probe_type": "rotating"
         }
       ],
       "dispatch_times": [
-        "15:10"
+        "15:45"
       ]
+    },
+    {
+      "plate": "沪A61166D",
+      "raw_values": [
+        "沪A61166D"
+      ],
+      "directions": [
+        1
+      ],
+      "roles": [
+        "next"
+      ],
+      "observations": [
+        {
+          "direction": 1,
+          "role": "next",
+          "stop_seq": 10,
+          "stop_id": "133781",
+          "stop_name": "金杨路云山路",
+          "arrive_time": "16",
+          "distance": "4847",
+          "remaining_stops": "8",
+          "service_hints": [],
+          "probe_type": "rotating"
+        },
+        {
+          "direction": 1,
+          "role": "next",
+          "stop_seq": 15,
+          "stop_id": "133785",
+          "stop_name": "张杨北路博兴路",
+          "arrive_time": "25",
+          "distance": "7259",
+          "remaining_stops": "13",
+          "service_hints": [],
+          "probe_type": "rotating"
+        }
+      ],
+      "dispatch_times": []
     }
   ],
   "errors": [],
@@ -1547,9 +1572,9 @@
   "watch_candidates": [],
   "tracking_probes": [],
   "line_id": "22201",
-  "unique_vehicle_count": 15,
-  "request_count": 23,
+  "unique_vehicle_count": 17,
+  "request_count": 22,
   "failed_sample_count": 0,
-  "avg_request_elapsed_ms": 1372,
-  "max_request_elapsed_ms": 1743
+  "avg_request_elapsed_ms": 1207,
+  "max_request_elapsed_ms": 3353
 }
