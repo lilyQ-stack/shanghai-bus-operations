@@ -1,5 +1,5 @@
 {
-  "sample_time_cst": "2026-12-07T10:10:43+08:00",
+  "sample_time_cst": "2026-12-07T10:14:32+08:00",
   "date_cst": "2026-12-07",
   "source": "https://api.shmaas.net",
   "route": "182路",
@@ -10,143 +10,143 @@
   "requests": [
     {
       "endpoint": "querytrafficline",
-      "elapsed_ms": 1192
+      "elapsed_ms": 1035
     },
     {
       "endpoint": "querybusline",
       "direction": 0,
-      "elapsed_ms": 1161
+      "elapsed_ms": 1002
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
       "stop_id": "start_143705",
       "probe_type": "rotating",
-      "elapsed_ms": 1309
+      "elapsed_ms": 1042
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
       "stop_id": "143706",
       "probe_type": "rotating",
-      "elapsed_ms": 1203
+      "elapsed_ms": 1100
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
       "stop_id": "143708",
       "probe_type": "rotating",
-      "elapsed_ms": 1273
+      "elapsed_ms": 1058
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
       "stop_id": "143710",
       "probe_type": "rotating",
-      "elapsed_ms": 1298
+      "elapsed_ms": 2143
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
       "stop_id": "143733",
       "probe_type": "rotating",
-      "elapsed_ms": 1173
+      "elapsed_ms": 1050
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
       "stop_id": "143735",
       "probe_type": "rotating",
-      "elapsed_ms": 1173
+      "elapsed_ms": 1813
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
       "stop_id": "143738",
       "probe_type": "rotating",
-      "elapsed_ms": 1239
+      "elapsed_ms": 1097
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
       "stop_id": "143722",
       "probe_type": "rotating",
-      "elapsed_ms": 1220
+      "elapsed_ms": 1099
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 0,
       "stop_id": "143724",
       "probe_type": "rotating",
-      "elapsed_ms": 1193
+      "elapsed_ms": 1138
     },
     {
       "endpoint": "querybusline",
       "direction": 1,
-      "elapsed_ms": 1119
+      "elapsed_ms": 1031
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
       "stop_id": "start_143740",
       "probe_type": "rotating",
-      "elapsed_ms": 1299
+      "elapsed_ms": 1013
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
       "stop_id": "143741",
       "probe_type": "rotating",
-      "elapsed_ms": 1211
+      "elapsed_ms": 1159
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
       "stop_id": "143765",
       "probe_type": "rotating",
-      "elapsed_ms": 1253
+      "elapsed_ms": 1074
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
       "stop_id": "143748",
       "probe_type": "rotating",
-      "elapsed_ms": 1184
+      "elapsed_ms": 1110
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
       "stop_id": "143770",
       "probe_type": "rotating",
-      "elapsed_ms": 1182
+      "elapsed_ms": 1119
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
       "stop_id": "143753",
       "probe_type": "rotating",
-      "elapsed_ms": 1247
+      "elapsed_ms": 1872
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
       "stop_id": "143757",
       "probe_type": "rotating",
-      "elapsed_ms": 1228
+      "elapsed_ms": 1041
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
       "stop_id": "143773",
       "probe_type": "rotating",
-      "elapsed_ms": 1151
+      "elapsed_ms": 1036
     },
     {
       "endpoint": "getbusstoparrivedetails",
       "direction": 1,
       "stop_id": "143763",
       "probe_type": "rotating",
-      "elapsed_ms": 1338
+      "elapsed_ms": 1068
     }
   ],
   "directions": [
@@ -317,21 +317,33 @@
           "stop_seq": 12,
           "stop_id": "143748",
           "stop_name": "东陆路新金桥路",
-          "arrive_time": "8",
-          "distance": "1988",
-          "remaining_stops": 3,
+          "arrive_time": "2",
+          "distance": "935",
+          "remaining_stops": 1,
+          "service_hints": [],
+          "probe_type": "rotating"
+        },
+        {
+          "direction": 1,
+          "role": "current",
+          "stop_seq": 17,
+          "stop_id": "143770",
+          "stop_name": "唐陆公路顾家浜路",
+          "arrive_time": "13",
+          "distance": "4833",
+          "remaining_stops": 6,
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "next",
-          "stop_seq": 17,
-          "stop_id": "143770",
-          "stop_name": "唐陆公路顾家浜路",
-          "arrive_time": "18",
-          "distance": "5885",
-          "remaining_stops": "8",
+          "stop_seq": 22,
+          "stop_id": "143753",
+          "stop_name": "唐陆公路南曹路",
+          "arrive_time": "24",
+          "distance": "8454",
+          "remaining_stops": "11",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -357,7 +369,7 @@
           "stop_id": "start_143740",
           "stop_name": "金杨路金口路",
           "dispatch_time": "10:35",
-          "dispatch_countdown": "剩余24分钟",
+          "dispatch_countdown": "剩余21分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -368,7 +380,7 @@
           "stop_id": "143741",
           "stop_name": "金杨路枣庄路",
           "dispatch_time": "10:35",
-          "dispatch_countdown": "剩余24分钟",
+          "dispatch_countdown": "剩余21分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -379,7 +391,7 @@
           "stop_id": "143765",
           "stop_name": "荷泽路长岛路",
           "dispatch_time": "10:35",
-          "dispatch_countdown": "剩余24分钟",
+          "dispatch_countdown": "剩余21分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -390,7 +402,7 @@
           "stop_id": "143748",
           "stop_name": "东陆路新金桥路",
           "dispatch_time": "10:35",
-          "dispatch_countdown": "剩余24分钟",
+          "dispatch_countdown": "剩余21分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -401,7 +413,7 @@
           "stop_id": "143770",
           "stop_name": "唐陆公路顾家浜路",
           "dispatch_time": "10:35",
-          "dispatch_countdown": "剩余24分钟",
+          "dispatch_countdown": "剩余21分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -412,7 +424,7 @@
           "stop_id": "143753",
           "stop_name": "唐陆公路南曹路",
           "dispatch_time": "10:35",
-          "dispatch_countdown": "剩余24分钟",
+          "dispatch_countdown": "剩余21分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -423,7 +435,7 @@
           "stop_id": "143757",
           "stop_name": "华夏三路城丰路",
           "dispatch_time": "10:35",
-          "dispatch_countdown": "剩余24分钟",
+          "dispatch_countdown": "剩余21分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -434,7 +446,7 @@
           "stop_id": "143773",
           "stop_name": "川沙路南桥路",
           "dispatch_time": "10:35",
-          "dispatch_countdown": "剩余24分钟",
+          "dispatch_countdown": "剩余21分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -445,7 +457,7 @@
           "stop_id": "143763",
           "stop_name": "川沙客运站",
           "dispatch_time": "10:35",
-          "dispatch_countdown": "剩余24分钟",
+          "dispatch_countdown": "剩余21分钟",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -470,24 +482,12 @@
         {
           "direction": 0,
           "role": "current",
-          "stop_seq": 27,
-          "stop_id": "143738",
-          "stop_name": "博兴路凌河路",
-          "arrive_time": "1",
-          "distance": "148",
-          "remaining_stops": 1,
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 0,
-          "role": "current",
           "stop_seq": 32,
           "stop_id": "143722",
           "stop_name": "金杨路金业路",
-          "arrive_time": "12",
-          "distance": "2691",
-          "remaining_stops": 6,
+          "arrive_time": "7",
+          "distance": "1993",
+          "remaining_stops": 4,
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -497,9 +497,9 @@
           "stop_seq": 35,
           "stop_id": "143724",
           "stop_name": "金杨路金口路",
-          "arrive_time": "17",
-          "distance": "4006",
-          "remaining_stops": "9",
+          "arrive_time": "13",
+          "distance": "3308",
+          "remaining_stops": "7",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -522,24 +522,12 @@
         {
           "direction": 1,
           "role": "current",
-          "stop_seq": 22,
-          "stop_id": "143753",
-          "stop_name": "唐陆公路南曹路",
-          "arrive_time": "1",
-          "distance": "115",
-          "remaining_stops": 1,
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 1,
-          "role": "next",
           "stop_seq": 27,
           "stop_id": "143757",
           "stop_name": "华夏三路城丰路",
-          "arrive_time": "10",
-          "distance": "3242",
-          "remaining_stops": "6",
+          "arrive_time": "4",
+          "distance": "1287",
+          "remaining_stops": 3,
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -549,9 +537,9 @@
           "stop_seq": 32,
           "stop_id": "143773",
           "stop_name": "川沙路南桥路",
-          "arrive_time": "18",
-          "distance": "5238",
-          "remaining_stops": "10",
+          "arrive_time": "13",
+          "distance": "3398",
+          "remaining_stops": "8",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -561,9 +549,9 @@
           "stop_seq": 35,
           "stop_id": "143763",
           "stop_name": "川沙客运站",
-          "arrive_time": "27",
-          "distance": "6950",
-          "remaining_stops": "14",
+          "arrive_time": "19",
+          "distance": "4995",
+          "remaining_stops": "11",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -589,21 +577,33 @@
           "stop_seq": 17,
           "stop_id": "143733",
           "stop_name": "唐陆公路唐龙路",
-          "arrive_time": "12",
-          "distance": "4150",
-          "remaining_stops": 5,
+          "arrive_time": "7",
+          "distance": "2466",
+          "remaining_stops": 3,
+          "service_hints": [],
+          "probe_type": "rotating"
+        },
+        {
+          "direction": 0,
+          "role": "current",
+          "stop_seq": 22,
+          "stop_id": "143735",
+          "stop_name": "唐陆公路台桥路",
+          "arrive_time": "17",
+          "distance": "5922",
+          "remaining_stops": 8,
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 0,
           "role": "next",
-          "stop_seq": 22,
-          "stop_id": "143735",
-          "stop_name": "唐陆公路台桥路",
-          "arrive_time": "22",
-          "distance": "7696",
-          "remaining_stops": "10",
+          "stop_seq": 27,
+          "stop_id": "143738",
+          "stop_name": "博兴路凌河路",
+          "arrive_time": "32",
+          "distance": "10591",
+          "remaining_stops": "13",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -626,24 +626,12 @@
         {
           "direction": 1,
           "role": "current",
-          "stop_seq": 2,
-          "stop_id": "143741",
-          "stop_name": "金杨路枣庄路",
-          "arrive_time": "1",
-          "distance": "98",
-          "remaining_stops": 1,
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 1,
-          "role": "current",
           "stop_seq": 7,
           "stop_id": "143765",
           "stop_name": "荷泽路长岛路",
-          "arrive_time": "10",
-          "distance": "2304",
-          "remaining_stops": 6,
+          "arrive_time": "7",
+          "distance": "1761",
+          "remaining_stops": 4,
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -653,9 +641,21 @@
           "stop_seq": 12,
           "stop_id": "143748",
           "stop_name": "东陆路新金桥路",
-          "arrive_time": "27",
-          "distance": "6603",
-          "remaining_stops": "11",
+          "arrive_time": "22",
+          "distance": "6060",
+          "remaining_stops": "9",
+          "service_hints": [],
+          "probe_type": "rotating"
+        },
+        {
+          "direction": 1,
+          "role": "next",
+          "stop_seq": 17,
+          "stop_id": "143770",
+          "stop_name": "唐陆公路顾家浜路",
+          "arrive_time": "36",
+          "distance": "9958",
+          "remaining_stops": "14",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -681,7 +681,7 @@
           "stop_id": "start_143740",
           "stop_name": "金杨路金口路",
           "dispatch_time": "10:20",
-          "dispatch_countdown": "剩余9分钟",
+          "dispatch_countdown": "剩余6分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -692,7 +692,7 @@
           "stop_id": "143741",
           "stop_name": "金杨路枣庄路",
           "dispatch_time": "10:20",
-          "dispatch_countdown": "剩余9分钟",
+          "dispatch_countdown": "剩余6分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -703,7 +703,7 @@
           "stop_id": "143765",
           "stop_name": "荷泽路长岛路",
           "dispatch_time": "10:20",
-          "dispatch_countdown": "剩余9分钟",
+          "dispatch_countdown": "剩余6分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -714,7 +714,7 @@
           "stop_id": "143748",
           "stop_name": "东陆路新金桥路",
           "dispatch_time": "10:20",
-          "dispatch_countdown": "剩余9分钟",
+          "dispatch_countdown": "剩余6分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -725,7 +725,7 @@
           "stop_id": "143770",
           "stop_name": "唐陆公路顾家浜路",
           "dispatch_time": "10:20",
-          "dispatch_countdown": "剩余9分钟",
+          "dispatch_countdown": "剩余6分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -736,7 +736,7 @@
           "stop_id": "143753",
           "stop_name": "唐陆公路南曹路",
           "dispatch_time": "10:20",
-          "dispatch_countdown": "剩余9分钟",
+          "dispatch_countdown": "剩余6分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -747,7 +747,7 @@
           "stop_id": "143757",
           "stop_name": "华夏三路城丰路",
           "dispatch_time": "10:20",
-          "dispatch_countdown": "剩余9分钟",
+          "dispatch_countdown": "剩余6分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -758,7 +758,7 @@
           "stop_id": "143773",
           "stop_name": "川沙路南桥路",
           "dispatch_time": "10:20",
-          "dispatch_countdown": "剩余9分钟",
+          "dispatch_countdown": "剩余6分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -769,7 +769,7 @@
           "stop_id": "143763",
           "stop_name": "川沙客运站",
           "dispatch_time": "10:20",
-          "dispatch_countdown": "剩余9分钟",
+          "dispatch_countdown": "剩余6分钟",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -794,24 +794,24 @@
         {
           "direction": 1,
           "role": "current",
-          "stop_seq": 17,
-          "stop_id": "143770",
-          "stop_name": "唐陆公路顾家浜路",
-          "arrive_time": "3",
-          "distance": "1334",
-          "remaining_stops": 2,
+          "stop_seq": 22,
+          "stop_id": "143753",
+          "stop_name": "唐陆公路南曹路",
+          "arrive_time": "10",
+          "distance": "3345",
+          "remaining_stops": 5,
           "service_hints": [],
           "probe_type": "rotating"
         },
         {
           "direction": 1,
           "role": "next",
-          "stop_seq": 22,
-          "stop_id": "143753",
-          "stop_name": "唐陆公路南曹路",
-          "arrive_time": "14",
-          "distance": "5174",
-          "remaining_stops": "7",
+          "stop_seq": 27,
+          "stop_id": "143757",
+          "stop_name": "华夏三路城丰路",
+          "arrive_time": "20",
+          "distance": "6472",
+          "remaining_stops": "10",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -837,7 +837,7 @@
           "stop_id": "start_143705",
           "stop_name": "川沙客运站",
           "dispatch_time": "10:15",
-          "dispatch_countdown": "剩余5分钟",
+          "dispatch_countdown": "即将发车",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -848,7 +848,7 @@
           "stop_id": "143706",
           "stop_name": "川环南路妙境路",
           "dispatch_time": "10:15",
-          "dispatch_countdown": "剩余5分钟",
+          "dispatch_countdown": "即将发车",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -859,7 +859,7 @@
           "stop_id": "143708",
           "stop_name": "新川路华城路",
           "dispatch_time": "10:15",
-          "dispatch_countdown": "剩余5分钟",
+          "dispatch_countdown": "即将发车",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -870,7 +870,7 @@
           "stop_id": "143710",
           "stop_name": "新德西路德川路",
           "dispatch_time": "10:15",
-          "dispatch_countdown": "剩余5分钟",
+          "dispatch_countdown": "即将发车",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -881,7 +881,7 @@
           "stop_id": "143733",
           "stop_name": "唐陆公路唐龙路",
           "dispatch_time": "10:15",
-          "dispatch_countdown": "剩余5分钟",
+          "dispatch_countdown": "即将发车",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -892,7 +892,7 @@
           "stop_id": "143735",
           "stop_name": "唐陆公路台桥路",
           "dispatch_time": "10:15",
-          "dispatch_countdown": "剩余5分钟",
+          "dispatch_countdown": "即将发车",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -903,7 +903,7 @@
           "stop_id": "143738",
           "stop_name": "博兴路凌河路",
           "dispatch_time": "10:15",
-          "dispatch_countdown": "剩余5分钟",
+          "dispatch_countdown": "即将发车",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -914,7 +914,7 @@
           "stop_id": "143722",
           "stop_name": "金杨路金业路",
           "dispatch_time": "10:15",
-          "dispatch_countdown": "剩余5分钟",
+          "dispatch_countdown": "即将发车",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -925,7 +925,7 @@
           "stop_id": "143724",
           "stop_name": "金杨路金口路",
           "dispatch_time": "10:15",
-          "dispatch_countdown": "剩余5分钟",
+          "dispatch_countdown": "即将发车",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -950,24 +950,12 @@
         {
           "direction": 0,
           "role": "current",
-          "stop_seq": 22,
-          "stop_id": "143735",
-          "stop_name": "唐陆公路台桥路",
-          "arrive_time": "5",
-          "distance": "905",
-          "remaining_stops": 2,
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 0,
-          "role": "next",
           "stop_seq": 27,
           "stop_id": "143738",
           "stop_name": "博兴路凌河路",
-          "arrive_time": "20",
-          "distance": "5575",
-          "remaining_stops": "7",
+          "arrive_time": "14",
+          "distance": "4080",
+          "remaining_stops": 4,
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -977,9 +965,9 @@
           "stop_seq": 32,
           "stop_id": "143722",
           "stop_name": "金杨路金业路",
-          "arrive_time": "31",
-          "distance": "8117",
-          "remaining_stops": "12",
+          "arrive_time": "24",
+          "distance": "6617",
+          "remaining_stops": "9",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -1006,9 +994,9 @@
           "stop_seq": 35,
           "stop_id": "143724",
           "stop_name": "金杨路金口路",
-          "arrive_time": "4",
-          "distance": "914",
-          "remaining_stops": 3,
+          "arrive_time": "1",
+          "distance": "173",
+          "remaining_stops": 1,
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1019,7 +1007,7 @@
           "stop_id": "start_143740",
           "stop_name": "金杨路金口路",
           "dispatch_time": "10:50",
-          "dispatch_countdown": "剩余39分钟",
+          "dispatch_countdown": "剩余36分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1030,7 +1018,7 @@
           "stop_id": "143741",
           "stop_name": "金杨路枣庄路",
           "dispatch_time": "10:50",
-          "dispatch_countdown": "剩余39分钟",
+          "dispatch_countdown": "剩余36分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1041,7 +1029,7 @@
           "stop_id": "143765",
           "stop_name": "荷泽路长岛路",
           "dispatch_time": "10:50",
-          "dispatch_countdown": "剩余39分钟",
+          "dispatch_countdown": "剩余36分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1052,7 +1040,7 @@
           "stop_id": "143748",
           "stop_name": "东陆路新金桥路",
           "dispatch_time": "10:50",
-          "dispatch_countdown": "剩余39分钟",
+          "dispatch_countdown": "剩余36分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1063,7 +1051,7 @@
           "stop_id": "143770",
           "stop_name": "唐陆公路顾家浜路",
           "dispatch_time": "10:50",
-          "dispatch_countdown": "剩余39分钟",
+          "dispatch_countdown": "剩余36分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1074,7 +1062,7 @@
           "stop_id": "143753",
           "stop_name": "唐陆公路南曹路",
           "dispatch_time": "10:50",
-          "dispatch_countdown": "剩余39分钟",
+          "dispatch_countdown": "剩余36分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1085,7 +1073,7 @@
           "stop_id": "143757",
           "stop_name": "华夏三路城丰路",
           "dispatch_time": "10:50",
-          "dispatch_countdown": "剩余39分钟",
+          "dispatch_countdown": "剩余36分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1096,7 +1084,7 @@
           "stop_id": "143773",
           "stop_name": "川沙路南桥路",
           "dispatch_time": "10:50",
-          "dispatch_countdown": "剩余39分钟",
+          "dispatch_countdown": "剩余36分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1107,7 +1095,7 @@
           "stop_id": "143763",
           "stop_name": "川沙客运站",
           "dispatch_time": "10:50",
-          "dispatch_countdown": "剩余39分钟",
+          "dispatch_countdown": "剩余36分钟",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -1135,7 +1123,7 @@
           "stop_id": "start_143705",
           "stop_name": "川沙客运站",
           "dispatch_time": "10:40",
-          "dispatch_countdown": "剩余30分钟",
+          "dispatch_countdown": "剩余26分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1146,7 +1134,7 @@
           "stop_id": "143706",
           "stop_name": "川环南路妙境路",
           "dispatch_time": "10:40",
-          "dispatch_countdown": "剩余30分钟",
+          "dispatch_countdown": "剩余26分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1157,7 +1145,7 @@
           "stop_id": "143708",
           "stop_name": "新川路华城路",
           "dispatch_time": "10:40",
-          "dispatch_countdown": "剩余30分钟",
+          "dispatch_countdown": "剩余26分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1168,7 +1156,7 @@
           "stop_id": "143710",
           "stop_name": "新德西路德川路",
           "dispatch_time": "10:40",
-          "dispatch_countdown": "剩余30分钟",
+          "dispatch_countdown": "剩余26分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1179,7 +1167,7 @@
           "stop_id": "143733",
           "stop_name": "唐陆公路唐龙路",
           "dispatch_time": "10:40",
-          "dispatch_countdown": "剩余30分钟",
+          "dispatch_countdown": "剩余26分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1190,7 +1178,7 @@
           "stop_id": "143735",
           "stop_name": "唐陆公路台桥路",
           "dispatch_time": "10:40",
-          "dispatch_countdown": "剩余30分钟",
+          "dispatch_countdown": "剩余26分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1201,7 +1189,7 @@
           "stop_id": "143738",
           "stop_name": "博兴路凌河路",
           "dispatch_time": "10:40",
-          "dispatch_countdown": "剩余30分钟",
+          "dispatch_countdown": "剩余26分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1212,7 +1200,7 @@
           "stop_id": "143722",
           "stop_name": "金杨路金业路",
           "dispatch_time": "10:40",
-          "dispatch_countdown": "剩余30分钟",
+          "dispatch_countdown": "剩余26分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1223,7 +1211,7 @@
           "stop_id": "143724",
           "stop_name": "金杨路金口路",
           "dispatch_time": "10:40",
-          "dispatch_countdown": "剩余30分钟",
+          "dispatch_countdown": "剩余26分钟",
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -1253,7 +1241,7 @@
           "stop_id": "start_143705",
           "stop_name": "川沙客运站",
           "dispatch_time": "11:05",
-          "dispatch_countdown": "剩余55分钟",
+          "dispatch_countdown": "剩余51分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1264,7 +1252,7 @@
           "stop_id": "143706",
           "stop_name": "川环南路妙境路",
           "dispatch_time": "11:05",
-          "dispatch_countdown": "剩余55分钟",
+          "dispatch_countdown": "剩余51分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1275,7 +1263,7 @@
           "stop_id": "143708",
           "stop_name": "新川路华城路",
           "dispatch_time": "11:05",
-          "dispatch_countdown": "剩余55分钟",
+          "dispatch_countdown": "剩余51分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1286,7 +1274,7 @@
           "stop_id": "143710",
           "stop_name": "新德西路德川路",
           "dispatch_time": "11:05",
-          "dispatch_countdown": "剩余55分钟",
+          "dispatch_countdown": "剩余51分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1297,7 +1285,7 @@
           "stop_id": "143733",
           "stop_name": "唐陆公路唐龙路",
           "dispatch_time": "11:05",
-          "dispatch_countdown": "剩余55分钟",
+          "dispatch_countdown": "剩余51分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1308,7 +1296,7 @@
           "stop_id": "143735",
           "stop_name": "唐陆公路台桥路",
           "dispatch_time": "11:05",
-          "dispatch_countdown": "剩余55分钟",
+          "dispatch_countdown": "剩余51分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1319,7 +1307,7 @@
           "stop_id": "143738",
           "stop_name": "博兴路凌河路",
           "dispatch_time": "11:05",
-          "dispatch_countdown": "剩余55分钟",
+          "dispatch_countdown": "剩余51分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1330,7 +1318,7 @@
           "stop_id": "143722",
           "stop_name": "金杨路金业路",
           "dispatch_time": "11:05",
-          "dispatch_countdown": "剩余55分钟",
+          "dispatch_countdown": "剩余51分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1341,19 +1329,7 @@
           "stop_id": "143724",
           "stop_name": "金杨路金口路",
           "dispatch_time": "11:05",
-          "dispatch_countdown": "剩余55分钟",
-          "service_hints": [],
-          "probe_type": "rotating"
-        },
-        {
-          "direction": 1,
-          "role": "current",
-          "stop_seq": 27,
-          "stop_id": "143757",
-          "stop_name": "华夏三路城丰路",
-          "arrive_time": "0",
-          "distance": "0",
-          "remaining_stops": 0,
+          "dispatch_countdown": "剩余51分钟",
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1363,9 +1339,9 @@
           "stop_seq": 32,
           "stop_id": "143773",
           "stop_name": "川沙路南桥路",
-          "arrive_time": "8",
-          "distance": "2111",
-          "remaining_stops": 5,
+          "arrive_time": "5",
+          "distance": "1564",
+          "remaining_stops": 4,
           "service_hints": [],
           "probe_type": "rotating"
         },
@@ -1375,9 +1351,9 @@
           "stop_seq": 35,
           "stop_id": "143763",
           "stop_name": "川沙客运站",
-          "arrive_time": "14",
-          "distance": "3708",
-          "remaining_stops": 8,
+          "arrive_time": "13",
+          "distance": "3161",
+          "remaining_stops": 7,
           "service_hints": [],
           "probe_type": "rotating"
         }
@@ -1395,6 +1371,6 @@
   "unique_vehicle_count": 13,
   "request_count": 21,
   "failed_sample_count": 0,
-  "avg_request_elapsed_ms": 1221,
-  "max_request_elapsed_ms": 1338
+  "avg_request_elapsed_ms": 1195,
+  "max_request_elapsed_ms": 2143
 }
