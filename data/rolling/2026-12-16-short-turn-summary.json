@@ -1,0 +1,62 @@
+{
+  "date_cst": "2026-12-16",
+  "generated_at_cst": "2026-12-16T10:42:29+08:00",
+  "provisional": true,
+  "counting_unit": "trip",
+  "trip_key": [
+    "plate",
+    "departure",
+    "direction"
+  ],
+  "analysis_rule_version": "dual-evidence-short-turn-v4-terminal-zone",
+  "semantics": "Trip-level rolling classification uses the same trip-isolated short-turn classifier as the full operations export: plate + departure + direction is one trip; reliable terminal ETA protects full trips; reverse physical progress confirms short turns.",
+  "sources": [
+    "data/shmaas/2026-12-16-浦东78路.jsonl",
+    "data/shmaas/2026-12-16-浦东35路.jsonl",
+    "data/shmaas/2026-12-16-182路.jsonl"
+  ],
+  "routes": {
+    "浦东78路": {
+      "cutoff_cst": "2026-12-16T10:31:57+08:00",
+      "candidate_count": 0,
+      "trip_count": 0,
+      "vehicle_count": 0,
+      "candidates": []
+    },
+    "浦东35路": {
+      "cutoff_cst": "2026-12-16T10:32:31+08:00",
+      "candidate_count": 3,
+      "trip_count": 3,
+      "vehicle_count": 3,
+      "candidates": [
+        {
+          "plate": "沪A11062A",
+          "direction": 0,
+          "departure": "06:36",
+          "origin": "东高路张杨北路",
+          "destination": "康恩路康浦路",
+          "reason": "原方向在全程43%处后消失；随后反向物理轨迹由seq28推进至seq62，推进34站，达到≥2站确认条件",
+          "last_reliable_stop": ""
+        },
+        {
+          "plate": "沪A62217D",
+          "direction": 1,
+          "departure": "07:12",
+          "origin": "康恩路康浦路",
+          "destination": "东高路张杨北路",
+          "reason": "原方向在全程34%处后消失；随后反向物理轨迹由seq39推进至seq56，推进17站，达到≥2站确认条件",
+          "last_reliable_stop": ""
+        },
+        {
+          "plate": "沪A68261D",
+          "direction": 1,
+          "departure": "07:24",
+          "origin": "康恩路康浦路",
+          "destination": "东高路张杨北路",
+          "reason": "原方向在全程36%处后消失；随后反向物理轨迹由seq39推进至seq56，推进17站，达到≥2站确认条件",
+          "last_reliable_stop": ""
+        }
+      ]
+    }
+  }
+}
