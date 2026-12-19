@@ -1,6 +1,6 @@
 {
   "date_cst": "2026-12-19",
-  "generated_at_cst": "2026-12-19T08:06:05+08:00",
+  "generated_at_cst": "2026-12-19T13:00:01+08:00",
   "provisional": true,
   "counting_unit": "trip",
   "trip_key": [
@@ -17,18 +17,46 @@
   ],
   "routes": {
     "浦东78路": {
-      "cutoff_cst": "2026-12-19T08:02:21+08:00",
+      "cutoff_cst": "2026-12-19T12:51:49+08:00",
       "candidate_count": 0,
       "trip_count": 0,
       "vehicle_count": 0,
       "candidates": []
     },
     "浦东35路": {
-      "cutoff_cst": "2026-12-19T08:02:44+08:00",
-      "candidate_count": 0,
-      "trip_count": 0,
-      "vehicle_count": 0,
-      "candidates": []
+      "cutoff_cst": "2026-12-19T12:52:20+08:00",
+      "candidate_count": 3,
+      "trip_count": 3,
+      "vehicle_count": 3,
+      "candidates": [
+        {
+          "plate": "沪A62981D",
+          "direction": 1,
+          "departure": "07:12",
+          "origin": "康恩路康浦路",
+          "destination": "东高路张杨北路",
+          "reason": "原方向在全程31%处后消失；随后反向物理轨迹由seq38推进至seq58，推进20站，达到≥2站确认条件",
+          "last_reliable_stop": ""
+        },
+        {
+          "plate": "沪A68375D",
+          "direction": 1,
+          "departure": "07:24",
+          "origin": "康恩路康浦路",
+          "destination": "东高路张杨北路",
+          "reason": "原方向在全程36%处后消失；随后反向物理轨迹由seq41推进至seq58，推进17站，达到≥2站确认条件",
+          "last_reliable_stop": ""
+        },
+        {
+          "plate": "沪A11062A",
+          "direction": 1,
+          "departure": "09:38",
+          "origin": "康恩路康浦路",
+          "destination": "东高路张杨北路",
+          "reason": "原方向在全程28%处后消失；随后反向物理轨迹由seq39推进至seq56，推进17站，达到≥2站确认条件",
+          "last_reliable_stop": ""
+        }
+      ]
     }
   }
 }
